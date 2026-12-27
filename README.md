@@ -1,0 +1,2 @@
+# lykaaa
+exercise 2
